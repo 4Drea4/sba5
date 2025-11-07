@@ -8,55 +8,30 @@
     <script src="script.js"defer></script>
 </head>
 <body>
-    <div class="header">
-  <h2>Blog Name</h2>
-</div>
-
-<div class="row">
+    
+        <form class="Blog-Form" aria-live="polite" >
+    <div class="row"></div>
     <div class="leftcolumn">
-        <div class="card">
-            <!-- input for the title -->
-          <input class="title" type="text" aria-placeholder="Type your Title" id="title" aria-required="true">
-          <span class="error-message" id="titleError" aria-live="polite"></span>
-          <button class="titleSubmit">Save Title</button>
+        <!-- <div class="card"> -->
+           
+    <!-- Blog title input -->
+    <label for="bTitle">Blog Title</label><br>
+    <input class="title" type="text" aria-placeholder="Type your Title" id="title" aria-required="true">
+    <span class="error-message" id="titleError" aria-live="polite"></span>
 
-          <h5>Title description, Nov 7, 2025</h5>
-            <!-- fake image placeholder -->
-          <img class="blog-image" type="image" id="blogpostimage1" alt="fakeimg" width="1000px" height="300px" src="https://unocasa.com/cdn/shop/articles/types_of_coffee_91a828a5-7ff3-427d-acaa-c8b7289c9e5a_1024x.jpg?v=1621261041">
-     <!-- blog post input -->
-          <input class="blog-input" aria-live="polite" aria-label="type" type="text" id="blog-editor" width="400px">
-          <span class="error-message" id="customEntryError" aria-live="polite" aria-required="true"></span>
-          <button class="postSubmit" id="postSubmitBtn" aria-live="polite">Submit Post</button>
-        </div>
-        
-    <div class="card">
-      <h2>TITLE HEADING</h2>
-      <h5>Title description, Sep 2, 2017</h5>
-      <div class="fakeimg" style="height:200px;">Image</div>
-      <p>Some text..</p>
-    </div>
-  </div>
-  <div class="rightcolumn">
-    <div class="card">
-      <h2>About Me</h2>
-      <div class="fakeimg" style="height:100px;">Image</div>
-      <p>Some text about me in culpa qui officia deserunt mollit anim..</p>
-    </div>
-    <div class="card">
-      <h3>Popular Post</h3>
-      <div class="fakeimg">Image</div><br>
-      <div class="fakeimg">Image</div><br>
-      <div class="fakeimg">Image</div>
-    </div>
-    <div class="card">
-      <h3>Follow Me</h3>
-      <p>Some text..</p>
-    </div>
-  </div>
-</div>
 
-<div class="footer">
-  <h2>Footer</h2>
-</div>
+    <label for="bEntry">Blog Entry</label>
+    <input class="blog-input" aria-live="polite" aria-label="type" type="text" id="blog-editor" width="400px">
+    <span class="error-message" id="customEntryError" aria-live="polite" aria-required="true"></span>
+    <br>
+    <input type="submit" value="Submit">
+  </form> 
+  
+
+
+
+  
+
+
 </body>
 </html>
