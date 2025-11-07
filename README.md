@@ -1,14 +1,19 @@
-# Reflection Questions on Final Lesson in DOM Module
+
+
+# How to Blog..
+I personally love journaling and I think Blogging is very close. Its taking your passions and interests and writing them down. In this local storage driven site *enter* your title and *write* your entry into the blog space and press submit for it to be recorded only to this browser in this window. 
+
+
+
+
+## Reflection Questions on Final Lesson in DOM Module
 
 1. A brief description of your project.
 We are preparing to create a local blog site. In this site we will be able to save our Blog Title, and its contents. The Blog should also record a time stamp. This will all be stored in more than likely an array of objects because upon submitting this it will print out and be shown on the page where we are able to make "edits" and remove/delete it if necessary. I have already begun setting up my project files and I am realizing it may make more sense to make a form element with one event listener submission.
 
 
-Instructions on how to run the application (if anything beyond opening index.html in a browser is needed).
-
-
-
 A reflection on your development process, challenges faced, and how you overcame them.
+I was struggling on writing the validation error messages so I referenced our last project. It took a while but I am ready to complete the next steps. Feeling a bit overhwelmed right now as there are so many more steps to complete. 
 
 
 Any known issues or features not implemented.
@@ -17,3 +22,4 @@ Any known issues or features not implemented.
 [](https://www.w3schools.com/html/html_forms.asp)
 [](https://www.w3schools.com/tags/tag_textarea.asp)
 [](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+[](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/noValidate)

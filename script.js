@@ -1,14 +1,46 @@
 
 // declaring variables
-const titles = document.getElementById('title').value 
-const blogs =document.getElementById('blog-input').value;
+const titles = document.getElementById('title');
+const blogs =document.getElementById('blog-text');
+const submitEntry =document.getElementById('submit');
+const titleError = document.getElementById('titleError');
+const blogError = document.getElementById('entryError');
+
+//Validation on title input
+
+titles.addEventListener('input',()=>{
+
+    if (titles.validity.valueMissing){
+        titles.setCustomValidity('Uh oh give it a title');
+} else if (titles.validity.tooShort){
+    titles.setCustomValidity('Uh oh this is too short.');
+}else{
+    titles.setCustomValidity('');
+}
+titleError.textContent = titles.validationMessage;
+});
+//validation on blog input
+blogs.addEventListener('input', () =>{
+    if (blogs.validity.valueMissing){
+        blogs.setCustomValidity('Uh oh lets write something');
+    }else if (blogs.validity.tooShort){
+        blogs.setCustomValidity('Uh oh lets write a bit more');
+    } else blogs.setCustomValidity('');
+
+    blogError.textContent = blogs.validationMessage;
+
+});
+
+
+
+
 
 //pass in input into an array. of objects
 
 
 //Handle New Post Form Submission:
-// titleSubmit 
-// id=postSubmitBtn
+
+
 
 //remove
 
