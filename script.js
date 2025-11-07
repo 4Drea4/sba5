@@ -5,7 +5,9 @@ const blogs =document.getElementById('blog-text');
 const submitEntry =document.getElementById('submit');
 const titleError = document.getElementById('titleError');
 const blogError = document.getElementById('entryError');
-
+const fullBlogEntry =document.getElementById('');
+const timestamp = Date;
+const newEntry = {titles,blogs,timestamp};
 //Validation on title input
 
 titles.addEventListener('input',()=>{

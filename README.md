@@ -23,3 +23,7 @@ Any known issues or features not implemented.
 [](https://www.w3schools.com/tags/tag_textarea.asp)
 [](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
 [](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/noValidate)
+[](https://www.geeksforgeeks.org/javascript/how-to-get-values-from-html-input-array-using-javascript/)
+[](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date)
+[]()
+[]()
