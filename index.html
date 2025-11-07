@@ -3,30 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My Personal Blog!</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js"defer></script>
 </head>
+
 <body>
-    
-        <form class="Blog-Form" aria-live="polite" >
-    <div class="row"></div>
-    <div class="leftcolumn">
-        <!-- <div class="card"> -->
+    <main class="container">
+        <h1 class="heading" >What's on your mind?</h1>
+        <form class="Blog-Form"  id="blog-form"    aria-live="polite" novalidate>
+   
            
     <!-- Blog title input -->
-    <label for="bTitle">Blog Title</label><br>
-    <input class="title" type="text" aria-placeholder="Type your Title" id="title" aria-required="true">
-    <span class="error-message" id="titleError" aria-live="polite"></span>
+     <div class="form-card">
+        <label for="bTitle">Blog Title</label>
+         <input class="title" type="text" aria-placeholder="Type your Title" id="title" aria-required="true" minlength="2" required/>
+         <!-- Error Span -->
+            <span class="error-message" id="titleError" aria-live="polite"></span>
+    </div>  
 
-
-    <label for="bEntry">Blog Entry</label>
-    <input class="blog-input" aria-live="polite" aria-label="type" type="text" id="blog-editor" width="400px">
-    <span class="error-message" id="customEntryError" aria-live="polite" aria-required="true"></span>
-    <br>
+    <!-- Blog entry input -->
+    <div class="form-card">
+        <label for="blog-entry">Blog Entry</label>
+        <textarea class="blog-input" aria-live="polite" aria-label="type" type="text" id="blog-text" aria-placeholder="Write whats on your mind" placeholder="Write whats on your mind" rows="4" cols="50" required ></textarea>
+    <span class="error-message" id="entryError" aria-live="polite" aria-required="true"></span>
+    </div>
     <input type="submit" value="Submit">
   </form> 
-  
+</main>
+
+
 
 
 

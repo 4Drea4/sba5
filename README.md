@@ -12,3 +12,8 @@ A reflection on your development process, challenges faced, and how you overcame
 
 
 Any known issues or features not implemented.
+
+
+[](https://www.w3schools.com/html/html_forms.asp)
+[](https://www.w3schools.com/tags/tag_textarea.asp)
+[](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
