@@ -22,6 +22,8 @@ I was running into errors / things I did not realize were issues:
 And it was honestly very weird in my opinion because I think I googled more toady than I have in my entire life..
  I had so many questions that I didnt before like when do I know when to append verses to render and will one be preferential to react? 
 
+I got an error in the console "Uncaught SyntaxError: let is disallowed as a lexically bound name (at script.js:16:1)"
+and I dont know about you but lexically bound sounds made up lol.
 
 [](https://www.w3schools.com/html/html_forms.asp)
 [](https://www.w3schools.com/tags/tag_textarea.asp)
@@ -32,7 +34,7 @@ And it was honestly very weird in my opinion because I think I googled more toad
 [](https://stackoverflow.com/questions/47304039/how-to-check-for-localstorage-value-before-page-loads)
 [](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString)
 [](https://www.reddit.com/r/learnprogramming/comments/10xfxto/append_dynamically_in_javascript_render_multiple/)
-[]()
+[](https://stackoverflow.com/questions/221294/how-do-i-get-a-timestamp-in-javascript)
 []()
 []()
 []()
