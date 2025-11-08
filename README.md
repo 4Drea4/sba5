@@ -17,6 +17,10 @@ I was struggling on writing the validation error messages so I referenced our la
 
 
 Any known issues or features not implemented.
+I was running into errors / things I did not realize were issues:
+"The label's for attribute doesn't match any element id. This might prevent the browser from correctly autofilling the form and.."
+And it was honestly very weird in my opinion because I think I googled more toady than I have in my entire life..
+ I had so many questions that I didnt before like when do I know when to append verses to render and will one be preferential to react? 
 
 
 [](https://www.w3schools.com/html/html_forms.asp)
@@ -26,8 +30,8 @@ Any known issues or features not implemented.
 [](https://www.geeksforgeeks.org/javascript/how-to-get-values-from-html-input-array-using-javascript/)
 [](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date)
 [](https://stackoverflow.com/questions/47304039/how-to-check-for-localstorage-value-before-page-loads)
-[]()
-[]()
+[](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString)
+[](https://www.reddit.com/r/learnprogramming/comments/10xfxto/append_dynamically_in_javascript_render_multiple/)
 []()
 []()
 []()

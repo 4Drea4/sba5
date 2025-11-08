@@ -15,22 +15,40 @@ const form = document.getElementById('blog-form');
 //create an array of objects to hold the submitted post
 let posts = JSON.parse(localStorage.getItem ('posts') || '[]');
 
-function createCard(post,index)
+form.addEventListener('submit',function (event){
+    event.preventDefault();
+const newPost = {
+    title: titles.value.trim(),
+    entry :blogs.value.trim(),
+    timestamp: new Date.toIsoString()
+};
+posts.push(newPost);
+localStorage.setItem('posts',JSON.stringify(posts));
+renderPosts();
+form.reset();
+});
+
+function renderPosts(){
+    blogList.innerHTML = '';
+    posts.forEach((p) 
 
 
-//create the function to create the elements and display them also add the remove button
-const blogCard = document.createElement('div');
 
 
-blogList.appendChild(div);
-h3.textContent=titleINput.value;
-p.textContent= contentInput.value;
-div.appendChild(p);
-/// removeButoon.textContent = "Remove";
-removeButton.addEventeListener("click", function (event)){
-    const displayedPost = event.target.closest('section');
-
+)
 }
+
+// //create the function to create the elements and display them also add the remove button
+// const blogCard = document.createElement('div');
+// function createCard(post,index){
+// }
+// blogList.appendChild(div);
+// h3.textContent = titles.value;
+// p.textContent= blogs.value;
+// div.appendChild(p);
+// /// removeButoon.textContent = "Remove";
+// removeButton.addEventeListener("click", function (event)){
+//     const displayedPost = event.target.closest('section');
 // .appendChild();
 // .appendChild(removeButton);
 
