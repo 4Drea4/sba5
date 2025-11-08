@@ -11,13 +11,13 @@
 <body>
     <main class="container">
         <h1 class="heading" >What's on your mind?</h1>
-        <form class="Blog-Form"  id="blog-form"    aria-live="polite" novalidate>
+        <form class="Blog-Form"  id="blog-form"  novalidate>
    
            
     <!-- Blog title input -->
      <div class="form-card">
-        <label for="bTitle">Blog Title</label>
-         <input class="title" type="text" aria-placeholder="Type your Title" id="title" aria-required="true" minlength="2" required/>
+        <label for="Title">Blog Title</label>
+         <input class="title" type="text" placeholder="Type your Title" id="title" aria-required="true" minlength="2" required/>
          <!-- Error Span -->
             <span class="error-message" id="titleError" aria-live="polite"></span>
     </div>  
@@ -25,11 +25,11 @@
     <!-- Blog entry input -->
     <div class="form-card">
         <label for="blog-entry">Blog Entry</label>
-        <textarea class="blog-input" aria-live="polite" aria-label="type" type="text" id="blog-text" aria-placeholder="Write whats on your mind" placeholder="Write whats on your mind" rows="4" cols="50" required ></textarea>
+        <textarea class="blog-input" aria-live="polite" aria-label="type" type="text" id="blog-text" placeholder="Write whats on your mind" rows="4" cols="50" required ></textarea>
     <span class="error-message" id="entryError" aria-live="polite" aria-required="true"></span>
     </div>
     <input type="date" value="2025-11-07" />
-    <button type="submit" value="Submit" onsubmit="">
+    <button type="submit" value="Submit" >
   </form> 
 
   <section id="finished-posts">

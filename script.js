@@ -2,16 +2,21 @@
 // declaring variables
 const titles = document.getElementById('title');
 const blogs =document.getElementById('blog-text');
-const submitEntry =document.getElementById('submit');
 const titleError = document.getElementById('titleError');
 const blogError = document.getElementById('entryError');
-const fullBlogEntry =document.getElementById('');
-const timestamp = Date;
 const newEntry = {titles,blogs,timestamp};
 const div = document.getElementById('blog-posts')
 const h3 = document.getElementById('blog-title');
 const p = document.getElementById('post');
-const blogList = document.getElementById('');
+const blogList = document.getElementById('finished-posts');
+const form = document.getElementById('blog-form');
+
+
+//create an array of objects to hold the submitted post
+let posts = JSON.parse(localStorage.getItem ('posts') || '[]');
+
+function createCard(post,index)
+
 
 //create the function to create the elements and display them also add the remove button
 const blogCard = document.createElement('div');
@@ -21,10 +26,20 @@ blogList.appendChild(div);
 h3.textContent=titleINput.value;
 p.textContent= contentInput.value;
 div.appendChild(p);
+/// removeButoon.textContent = "Remove";
+removeButton.addEventeListener("click", function (event)){
+    const displayedPost = event.target.closest('section');
 
-
+}
+// .appendChild();
+// .appendChild(removeButton);
 
 //append this div to the main div 
+
+
+
+
+
 //Validation on title input
 titles.addEventListener('input',()=>{
 
