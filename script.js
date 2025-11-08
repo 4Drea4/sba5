@@ -25,7 +25,7 @@ form.reset();
 
 function renderPosts(){
     blogList.innerHTML = '';
-    posts.forEach((p)=> {
+    posts.forEach((p,index)=> {
 
         const card= document.createElement('div');
         card.className = 'post-card';
@@ -40,6 +40,22 @@ function renderPosts(){
         date.textContent = new Date(p.timestamp).toLocaleDateString();
         card.append(h3,ptag, date);
         blogList.appendChild(card);
+
+        //remove
+        const removeButton = document.createElement("button");
+        removeButton.textContent= "Remove";
+        removeButton.className = 'erase';
+        card.append(h3,ptag,date,removeButton);
+
+
+        removeButton.addEventListener('click', ()=> {
+            posts.splice(index,1);
+            localStorage.setItem('posts' ,JSON.stringify(posts));
+            renderPosts();
+
+
+
+        })
 
         //('de-DE', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }))
     }
@@ -78,7 +94,8 @@ blogs.addEventListener('input', () =>{
     blogError.textContent = blogs.validationMessage;
 });
 
-
+// card.append(h3,ptag,date,removeButton);
+// blogList.appendChild(card);
 
 // If valid, create a new post object (e.g., with id, title, content, timestamp).
 
