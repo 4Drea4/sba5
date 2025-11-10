@@ -1,5 +1,5 @@
 body{
-  background-color:#a2d2ff ;
+  background-color:#556F44;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -9,7 +9,7 @@ margin: 0;
 }
 
 .container{
-  background-color:#ffc8dd ;
+  background-color: #ffffff;
   border-radius: 20px;
   max-width: 900px; 
   padding: 32px 24px;
@@ -25,7 +25,7 @@ margin: 0;
 
 .title{
   border-radius: 50px;
-  background-color: #bde0fe;
+  background-color: #DEDBD2;
   text-align: center;
   padding: .5rem;
   border: none;
@@ -34,7 +34,7 @@ margin: 0;
 
 }
 .blog-input, .date {
-  background-color: #bde0fe;
+  background-color: #DEDBD2;
   border-radius: 40px;
   padding: .5rem;
   text-align: center;
@@ -49,7 +49,8 @@ margin: 0;
   text-align: center;
   align-items: center;
   box-sizing: border-box;
-  background-color:#cdb4db;
+  background-color:#283F3B ;
+  color: #ffffff;
   padding: 10px;
   min-width: 120px;
   cursor: pointer;
@@ -62,7 +63,7 @@ margin: 0;
   gap: 1 rem;
 }
 .post-card{
-  background-color: #ffafcc;
+  background-color:#95BF74 ;
   border-radius: 10px;
   display: flex;
   gap:.5 rem;
@@ -72,7 +73,7 @@ margin: 0;
 
 }
 .post-card h3 {
-  color: black;
+  color: rgb(0, 0, 0);
 }
 .post{
   display: grid;
@@ -92,10 +93,58 @@ margin-bottom: 1rem;
     grid-template-columns: repeat(2, 1fr);
   }
 }
+@media(max-width: 700px){
+  .container{
+    max-width: 500px;
+    padding: 24px 16px;
+  }
+  .blog-input{
+    max-width: 460px;
+    justify-content: center;
+  }
+  .posts{
+    grid-template-columns: repeat(auto-fit);
+  }
+}
+@media (max-width: 600px){
+  body{
+    padding: 12px;
+  }
 
+  .container{
+    padding: 20px  14px;
+    border-radius: 16px;
+  }
+
+  .title, .blog-input, .date, .submit{
+    font-size:.8rem;
+    padding: .4rem;
+  }
+  .submit{
+    min-width: none;
+  }
+  .posts{
+    grid-template-columns: 1fr;
+    gap:.75 rem;
+  }
+  .post-card{
+    padding: .6rem;
+    font-size: .9rem;
+  }
+  #finished-posts h2{
+    font-size:1 rem;
+    text-align:center;
+  }
+}
 /* 
 #cdb4db;
 #ffc8dd
 #ffafcc
 #bde0fe
 #a2d2ff */
+
+ /* Tiffany Blue: #99DDC8;
+ Pistachio: #95BF74;
+ Asparagus: #659B5E
+ Fern Green: #556F44;
+ Dark slate gray: #283F3B */
