@@ -2,14 +2,33 @@ body{
   background-color:#a2d2ff ;
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 .container{
   background-color:#ffc8dd ;
-  border-radius: 50px;
+  border-radius: 20px;
   width: 800px;
+  padding: 1rem;
+}
+.erase{
+  background-color: #cdb4db;
+  color:#47001a;
+  color:rgb(0, 0, 0);
 }
 
+.title{
+  border-radius: 50px;
+  background-color: #ffc8dd;
+  text-align: center;
+  padding: 1rem;
+
+}
+.blog-text{
+  background-color: #a2d2ff;
+  border-radius: 40px;
+  padding: 1rem;
+}
 /* 
 #cdb4db;
 #ffc8dd
